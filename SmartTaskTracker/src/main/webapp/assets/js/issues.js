@@ -1,15 +1,8 @@
-// ==================================
-// ISSUE PAGE - JAVASCRIPT FUNCTIONS
-// ==================================
 
-// Global Variables
 let currentIssueId = null;
 let deleteIssueIdTemp = null;
 let issueMemberCount = 0;
 
-// ==================================
-// ISSUE FORM FUNCTIONS
-// ==================================
 
 // Open Issue Form
 function openIssueForm() {
@@ -58,9 +51,6 @@ function loadUserTasks() {
         .catch(error => console.error('Error loading tasks:', error));
 }
 
-// ==================================
-// ASSIGNMENT TYPE HANDLING
-// ==================================
 
 // Handle Assignment Type Change
 function handleIssueAssignmentChange() {
@@ -158,9 +148,6 @@ function fetchIssueUserName(emailInput) {
         });
 }
 
-// ==================================
-// FORM SUBMISSION
-// ==================================
 
 // Collect Member Emails Before Submit
 document.addEventListener('DOMContentLoaded', function() {
@@ -192,9 +179,9 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-// ==================================
+
 // ISSUE CLOSE FUNCTIONS
-// ==================================
+
 
 function toggleIssueClose(issueId, isChecked) {
     const checkbox = document.querySelector('input[data-issue-id="' + issueId + '"]');
@@ -233,9 +220,8 @@ function confirmIssueClose() {
     }
 }
 
-// ==================================
+
 // ISSUE DETAILS
-// ==================================
 
 function viewIssueDetails(issueId) {
     fetch('getIssueDetails?issueId=' + issueId)
@@ -258,9 +244,8 @@ function closeIssueDetails() {
     document.getElementById('issueDetailsModal').style.display = 'none';
 }
 
-// ==================================
+
 // DELETE ISSUE
-// ==================================
 
 function confirmDeleteIssue(issueId, issueName) {
     deleteIssueIdTemp = issueId;
@@ -279,9 +264,9 @@ function closeDeleteIssueModal() {
     deleteIssueIdTemp = null;
 }
 
-// ==================================
+
 // UTILITY FUNCTIONS
-// ==================================
+
 
 // Close modals on outside click
 window.addEventListener('click', function(event) {
